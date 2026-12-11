@@ -497,7 +497,7 @@ html.all .hero { min-height: 0; }
   border-radius: 28px;
   background: #11172b;
   border: 1px solid rgba(185, 204, 255, 0.45);
-  box-shadow: -18px 22px 50px -18px #000;
+  box-shadow: 0 0 34px -4px rgba(125, 216, 232, 0.65), -18px 22px 50px -18px #000;
 }
 .phone-screen {
   aspect-ratio: 390 / 844;
@@ -529,7 +529,8 @@ html.all .hero { min-height: 0; }
   margin-top: 40px;
 }
 .work-pick { display: block; color: var(--dim); text-decoration: none; font-size: 14px; transition: color 0.18s ease; }
-.work-pick img {
+.work-pick .shot { position: relative; padding: 0 9px 12px 0; margin-bottom: 8px; }
+.work-pick .shot-desk {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
@@ -537,13 +538,28 @@ html.all .hero { min-height: 0; }
   object-position: top;
   border-radius: 12px;
   border: 2px solid var(--line);
-  margin-bottom: 8px;
   transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.work-pick .shot-phone {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 26%;
+  height: auto;
+  aspect-ratio: 390 / 844;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 9px;
+  border: 2px solid #b9ccff;
+  background: var(--space-2);
+  box-shadow: 0 0 16px -2px rgba(125, 216, 232, 0.65);
+  transition: box-shadow 0.18s ease;
 }
 .work-pick span { display: block; line-height: 1.35; }
 .work-pick:hover, .work-pick[aria-current] { color: var(--ink); }
-.work-pick:hover img { border-color: var(--line-strong); }
-.work-pick[aria-current] img { border-color: var(--ice); box-shadow: 0 0 24px -4px rgba(125, 216, 232, 0.7); }
+.work-pick:hover .shot-desk { border-color: var(--line-strong); }
+.work-pick:hover .shot-phone { box-shadow: 0 0 24px 0 rgba(125, 216, 232, 0.9); }
+.work-pick[aria-current] .shot-desk { border-color: var(--ice); box-shadow: 0 0 24px -4px rgba(125, 216, 232, 0.7); }
 
 /* ---------- цены ---------- */
 
@@ -631,6 +647,14 @@ html.all .hero { min-height: 0; }
 }
 .price-hit li { color: #d3dcf6; }
 .price-hit li::before { color: var(--ice); }
+
+.price-support {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 20px;
+}
+.price-support strong { white-space: nowrap; }
+.price-support + .price-note { margin-top: 12px; }
 
 .price-note {
   margin-top: 36px;
