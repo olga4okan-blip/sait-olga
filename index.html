@@ -15,7 +15,7 @@
   <header class="site-header">
     <a class="logo" href="#top">Ольга<span>/</span>сайты</a>
     <nav class="nav">
-      <a href="#cases">Кейсы</a>
+      <a href="#cases">Работы</a>
       <a href="#prices">Цены</a>
       <a href="#process">Как работаю</a>
       <a href="#contacts">Контакты</a>
@@ -69,38 +69,62 @@
       </div>
     </div>
 
-    <!-- ---------- кейсы ---------- -->
+    <!-- ---------- работы (витрина) ---------- -->
     <section class="section" id="cases">
-      <h2 class="section-title reveal">Свежие работы</h2>
-      <p class="section-sub reveal">Живые сайты реальных бизнесов - не макеты из портфолио</p>
+      <h2 class="section-title reveal">Мои работы</h2>
+      <p class="section-sub reveal">Выберите проект и откройте его вживую. Рядом с каждым написано, это заказ клиента или демо, которое я собрала для местного бизнеса по своей инициативе.</p>
 
-      <div class="cases">
-        <article class="case reveal">
-          <div class="case-shot">
-            <img src="assets/case-gifts.png" alt="Сайт магазина новогодних подарков - главная страница" loading="lazy" />
-          </div>
-          <div class="case-info">
-            <h3>Новогодние подарки с любовью</h3>
-            <p>Интернет-магазин авторских композиций в Тюмени: каталог, корзина, оформление заказа, QR-наклейки для упаковки.</p>
-            <ul class="case-tags">
-              <li>магазин</li><li>брендинг</li><li>QR</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="case case-rev reveal">
-          <div class="case-shot">
-            <img src="assets/case-onepage.png" alt="Одностраничный сайт новогодних подарков в винном стиле" loading="lazy" />
-          </div>
-          <div class="case-info">
-            <h3>Новогодние подарки - промо-страница</h3>
-            <p>Промо-версия в премиальном винном стиле для рекламы: серебристое свечение кнопок, адаптив под телефон.</p>
-            <ul class="case-tags">
-              <li>лендинг</li><li>промо</li><li>дизайн 2026</li>
-            </ul>
-          </div>
-        </article>
+      <div class="stage reveal">
+        <div class="devices">
+          <a class="browser" id="wLinkShot" href="https://olga4okan-blip.github.io/novogodnie-podarki/" target="_blank" rel="noopener" aria-label="Открыть сайт в новой вкладке">
+            <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <img id="wDesktop" src="assets/works/01-desktop.webp" alt="Первый экран сайта на компьютере" width="1200" height="750" />
+          </a>
+          <div class="phone"><div class="phone-screen" id="wScroll" tabindex="0" aria-label="Тот же сайт на телефоне, можно прокручивать">
+            <img id="wPhone" src="assets/works/01-phone.webp" alt="Сайт на экране телефона" />
+          </div></div>
+        </div>
+        <div class="work-info" aria-live="polite">
+          <p class="work-kind" id="wKind">Сайт для клиента</p>
+          <h3 id="wTitle">Новогодние подарки с любовью</h3>
+          <p class="work-place" id="wPlace">Интернет-магазин композиций ручной работы, Тюмень</p>
+          <p id="wAbout">Каталог, корзина, оформление заказа и QR-наклейки для упаковки.</p>
+          <a class="btn btn-dark" id="wLink" href="https://olga4okan-blip.github.io/novogodnie-podarki/" target="_blank" rel="noopener">Открыть сайт</a>
+        </div>
       </div>
+
+      <ul class="works reveal">
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/novogodnie-podarki/" target="_blank" rel="noopener" aria-current="true"
+          data-title="Новогодние подарки с любовью" data-place="Интернет-магазин композиций ручной работы, Тюмень" data-about="Каталог, корзина, оформление заказа и QR-наклейки для упаковки." data-kind="Сайт для клиента" data-desktop="assets/works/01-desktop.webp" data-phone="assets/works/01-phone.webp">
+          <img src="assets/works/01-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Новогодние подарки с любовью</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/cvety-68005702366-demo/" target="_blank" rel="noopener"
+          data-title="Nicolette" data-place="Клубника в шоколаде и цветы, Ханты-Мансийск" data-about="Витрина букетов и клубники в шоколаде с заказом в мессенджере." data-kind="Демо-проект" data-desktop="assets/works/02-desktop.webp" data-phone="assets/works/02-phone.webp">
+          <img src="assets/works/02-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Nicolette</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/kosmetologiya-111859881049-demo/" target="_blank" rel="noopener"
+          data-title="Новая Эра" data-place="Институт красоты, Тюмень" data-about="Услуги и цены салона с записью." data-kind="Демо-проект" data-desktop="assets/works/03-desktop.webp" data-phone="assets/works/03-phone.webp">
+          <img src="assets/works/03-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Новая Эра</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/kvadrat-barbershop-demo/" target="_blank" rel="noopener"
+          data-title="Квадрат" data-place="Барбершоп, Тюмень" data-about="Прайс с длительностью услуг и запись к мастеру." data-kind="Демо-проект" data-desktop="assets/works/04-desktop.webp" data-phone="assets/works/04-phone.webp">
+          <img src="assets/works/04-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Квадрат</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/shad-protektor/" target="_blank" rel="noopener"
+          data-title="Протектор" data-place="Шиномонтаж, Шадринск" data-about="Услуги шиномонтажа и отзывы водителей." data-kind="Демо-проект" data-desktop="assets/works/05-desktop.webp" data-phone="assets/works/05-phone.webp">
+          <img src="assets/works/05-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Протектор</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/khv-buffspace-demo/" target="_blank" rel="noopener"
+          data-title="BuffSpace" data-place="Школа английского и китайского, Хабаровск" data-about="Сайт языковой школы вместо неработающего старого." data-kind="Демо-проект" data-desktop="assets/works/06-desktop.webp" data-phone="assets/works/06-phone.webp">
+          <img src="assets/works/06-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>BuffSpace</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/andresolka/" target="_blank" rel="noopener"
+          data-title="Антресолька" data-place="Антресоли и шкафы на заказ" data-about="Расчёт мебели по вашим размерам." data-kind="Учебный проект" data-desktop="assets/works/07-desktop.webp" data-phone="assets/works/07-phone.webp">
+          <img src="assets/works/07-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Антресолька</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/suveniry-195216112615-demo/" target="_blank" rel="noopener"
+          data-title="След сороки" data-place="Этно-сувениры, Тобольск" data-about="Витрина сувениров и музыкальных инструментов." data-kind="Демо-проект" data-desktop="assets/works/08-desktop.webp" data-phone="assets/works/08-phone.webp">
+          <img src="assets/works/08-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>След сороки</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/shary-40917896945-demo/" target="_blank" rel="noopener"
+          data-title="Волшебная лавка" data-place="Воздушные шары с доставкой, Тюмень" data-about="Шары к празднику с заказом доставки." data-kind="Демо-проект" data-desktop="assets/works/09-desktop.webp" data-phone="assets/works/09-phone.webp">
+          <img src="assets/works/09-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Волшебная лавка</span></a></li>
+        <li><a class="work-pick" href="https://olga4okan-blip.github.io/sladosti-232538779992-demo/" target="_blank" rel="noopener"
+          data-title="Candy Cat and Jelly" data-place="Сладости из Европы и Азии, Ханты-Мансийск" data-about="Яркая витрина магазина мармелада." data-kind="Демо-проект" data-desktop="assets/works/10-desktop.webp" data-phone="assets/works/10-phone.webp">
+          <img src="assets/works/10-desktop.webp" alt="" width="1200" height="750" loading="lazy" /><span>Candy Cat and Jelly</span></a></li>
+      </ul>
     </section>
 
     <!-- ---------- цены ---------- -->
@@ -376,6 +400,40 @@
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       requestAnimationFrame(parallax);
     }
+
+    // витрина: клик по миниатюре показывает проект, телефон сам листает сайт
+    (function () {
+      var picks = [].slice.call(document.querySelectorAll('.work-pick'));
+      var screen = document.getElementById('wScroll');
+      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var $ = function (id) { return document.getElementById(id); };
+      var pos = 0, hold = false, seen = false;
+      ['pointerenter', 'pointerdown', 'focus'].forEach(function (t) { screen.addEventListener(t, function () { hold = true; }); });
+      ['pointerleave', 'blur'].forEach(function (t) { screen.addEventListener(t, function () { hold = false; pos = screen.scrollTop; }); });
+      new IntersectionObserver(function (en) { seen = en[0].isIntersecting; }).observe(screen);
+      if (!still) setInterval(function () {
+        var max = screen.scrollHeight - screen.clientHeight;
+        if (hold || !seen || max <= 0) return;
+        pos = pos > max + 60 ? 0 : pos + 1;
+        screen.scrollTop = pos;
+      }, 30);
+      picks.forEach(function (a) {
+        a.addEventListener('click', function (ev) {
+          if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+          ev.preventDefault();
+          var d = a.dataset;
+          picks.forEach(function (p) { p.removeAttribute('aria-current'); });
+          a.setAttribute('aria-current', 'true');
+          $('wTitle').textContent = d.title; $('wPlace').textContent = d.place;
+          $('wAbout').textContent = d.about; $('wKind').textContent = d.kind;
+          $('wDesktop').src = d.desktop; $('wPhone').src = d.phone;
+          $('wLink').href = $('wLinkShot').href = a.href;
+          pos = screen.scrollTop = 0;
+          var stage = document.querySelector('.stage');
+          if (stage.getBoundingClientRect().top < 0) stage.scrollIntoView({ block: 'start' });
+        });
+      });
+    })();
   </script>
 
 </body>
