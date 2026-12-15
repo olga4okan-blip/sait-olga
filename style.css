@@ -565,8 +565,8 @@ html.all .hero { min-height: 0; }
 
 .price-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
 }
 
 .price-card {
@@ -887,6 +887,10 @@ a:focus-visible, .btn:focus-visible {
 }
 
 /* ---------- адаптив ---------- */
+
+@media (max-width: 1200px) {
+  .price-grid { grid-template-columns: repeat(2, 1fr); }
+}
 
 @media (max-width: 900px) {
   .nav { display: none; }
